@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Alawi Overlay</title>
+
+<style>
+body {
+  margin: 0;
+  overflow: hidden;
+  background: transparent;
+  font-family: Arial, sans-serif;
+}
+
+/* 💬 YOUTUBE CHAT (TOP CENTER) */
+.yt-chat {
+  position: absolute;
+  top: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 70%;
+  height: 12%;
+  border: none;
+}
+
+/* 🎮 CENTER ALERTS (GAMEPLAY AREA) */
+.center-alert {
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 70%;
+  height: 25%;
+  border: none;
+}
+
+/* 🎯 UNDER GAMEPLAY (CENTERED) */
+.recent {
+  position: absolute;
+  top: 58%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 55%;
+  height: 10%;
+  border: none;
+  opacity: 0.95;
+}
+
+/* 🏆 BOTTOM LEFT (TOP LIKERS) */
+.left-board {
+  position: absolute;
+  bottom: 24%;
+  left: 6%;
+  width: 38%;
+  height: 14%;
+  border: none;
+}
+
+/* 🏆 BOTTOM RIGHT (TOP GIFTERS) */
+.right-board {
+  position: absolute;
+  bottom: 24%;
+  right: 6%;
+  width: 38%;
+  height: 14%;
+  border: none;
+}
+
+iframe {
+  background: transparent;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- 💬 YOUTUBE CHAT -->
+<iframe class="yt-chat" src="https://chat.restream.io/embed?token=caf8ee16-bc92-4def-afca-49a6b06f84db"></iframe>
+
+<!-- 🔥 STREAMLABS ALERT -->
+<iframe class="center-alert" src="https://streamlabs.com/alert-box/v3/DEADC83D4FD35151A0B1BFF9841EB18DF95A5DB398726DA6D7C2F6012346732EC7A8838BEAB44F2AF2633DB14DADCF66718851F81C55B0B7EE22E9823B3AD329143512836BFF6A45357983153AD31D6CB4151B08B1B28A8F66980F5E7471B03F26CF8CC2490C8C57FBD796019C3A9ECADEBB28F655296FC02CDE99EF56"></iframe>
+
+<!-- 🔥 TIKTOK ALERTS -->
+<iframe class="center-alert" src="https://tikfinity.zerody.one/widget/myactions?cid=2219554&screen=1"></iframe>
+<iframe class="center-alert" src="https://tikfinity.zerody.one/widget/myactions?cid=2219554&screen=2"></iframe>
+<iframe class="center-alert" src="https://tikfinity.zerody.one/widget/firework?cid=2219554"></iframe>
+
+<!-- 🎯 LAST FOLLOWER + GIFTER (CENTER UNDER GAMEPLAY) -->
+<iframe class="recent" src="https://tikfinity.zerody.one/widget/lastx?cid=2219554&x=follower"></iframe>
+<iframe class="recent" src="https://tikfinity.zerody.one/widget/lastx?cid=2219554&x=gifter"></iframe>
+
+<!-- 🏆 TOP LIKERS / GIFTERS -->
+<iframe class="left-board" src="https://tikfinity.zerody.one/widget/topliker?cid=2219554"></iframe>
+<iframe class="right-board" src="https://tikfinity.zerody.one/widget/topgifter?cid=2219554"></iframe>
+
+</body>
+</html>
